@@ -7,5 +7,14 @@ public class Actividad13 {
         String nota3Texto = "9.0";
 
         // TODO: convierte y calcula el promedio.
+        
+        double nota1Double = Double.parseDouble(nota1Texto);
+        double nota2Double = Double.parseDouble(nota2Texto);
+        double nota3Double = Double.parseDouble(nota3Texto);
+        
+        double promedio = (nota1Double + nota2Double + nota3Double) / 3;
+        
+        System.out.println("Promedio: " + promedio);
+        
     }
 }

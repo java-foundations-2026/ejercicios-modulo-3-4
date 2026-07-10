@@ -5,5 +5,13 @@ public class Actividad06 {
         String edadTexto = "15";
 
         // TODO: convierte a int y calcula la edad del proximo anio.
+        int edadActual = Integer.parseInt(edadTexto);
+        
+        int edadProximoAnio = edadActual;
+        
+        
+        System.out.println("Edad actual: " + edadActual);
+        System.out.println("Edad próximo año: " + edadProximoAnio);
+        
     }
 }
