@@ -5,7 +5,11 @@ public class Actividad04 {
         String a = "10";
         String b = "5";
         String resultado = a + b;
-
-        System.out.println("Resultado: " + resultado);
+        
+        int num1 = Integer.parseInt(a);
+        int num2 = Integer.parseInt(b);
+        int num3 = Integer.parseInt(resultado);
+        num3 = num1 + num2;
+        System.out.println("Resultado: " + num3);
     }
 }
