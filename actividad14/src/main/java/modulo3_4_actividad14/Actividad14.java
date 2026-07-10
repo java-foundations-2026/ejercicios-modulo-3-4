@@ -5,5 +5,13 @@ public class Actividad14 {
         String metrosTexto = "2.5";
 
         // TODO: convierte a double y calcula centimetros y kilometros.
+        double metros = Double.parseDouble(metrosTexto);
+
+        double centimetros = metros * 100;
+        double kilometros = metros / 1000;
+
+        System.out.println(metros);
+        System.out.println(kilometros + " Kilometros");
+        System.out.println(centimetros + " Centimetros");
     }
 }
