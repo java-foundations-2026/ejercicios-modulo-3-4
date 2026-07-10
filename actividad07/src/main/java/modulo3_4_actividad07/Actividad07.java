@@ -5,5 +5,7 @@ public class Actividad07 {
         String precioTexto = "7.5";
 
         // TODO: convierte a double y calcula dos unidades.
+        double precio = Double.parseDouble(precioTexto);
+        System.out.println("Precio: " + precio);
     }
 }

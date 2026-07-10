@@ -5,5 +5,9 @@ public class Actividad09 {
         double nota = 8.75;
 
         // TODO: aplica casting a int y muestra los valores.
+        int notaEntera = (int) nota;
+
+        System.out.println("Nota: " + nota);
+        System.out.println("NotaEntera: " + notaEntera);
     }
 }

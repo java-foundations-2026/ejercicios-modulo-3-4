@@ -5,5 +5,8 @@ public class Actividad08 {
         int puntos = 120;
 
         // TODO: guarda puntos en un double y muestra ambos valores.
+        double puntosDouble = puntos;
+        System.out.println("Puntos int: " + puntos);
+        System.out.println("Puntos double: " + puntosDouble);
     }
 }
