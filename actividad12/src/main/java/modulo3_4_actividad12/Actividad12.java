@@ -6,5 +6,9 @@ public class Actividad12 {
         String cantidadTexto = "4";
 
         // TODO: convierte ambos valores y calcula el total.
+        
+        double precioNumero = Double.parseDouble(precioTexto);
+        int cantidadNumero = Integer.parseInt(cantidadTexto);
+        System.out.println("Total: " + precioNumero * cantidadNumero);
     }
 }

@@ -6,5 +6,7 @@ public class Actividad11 {
         int anioActual = 2026;
 
         // TODO: calcula la edad aproximada.
+        int anioNacimientoNumero = Integer.parseInt(anioNacimientoTexto) ;
+        System.out.println("Edad aproximada: " + (anioActual - anioNacimientoNumero));
     }
 }
